@@ -6,14 +6,14 @@
 </div>--->
 
 <div align="center">
-  <img src="https://count.getloli.com/@HienMinh56?name=HienMinh56&theme=rule34&padding=3&offset=0&align=top&scale=1.5&pixelated=1&darkmode=0&num=404"  />
+  <img src="https://count.getloli.com/@HienMinh56?name=HienMinh56&theme=rule34&padding=3&offset=0&align=top&scale=1.5&pixelated=1&darkmode=0"  />
 </div>
 
 <h2 align="left"><img src="https://media.tenor.com/fwObxqdMYhoAAAAi/imaginarystory-bongo-cat.gif" width="40px" height="35px"> About Me:</h2>
 
 <img align="right" width="225px" height="220px" src="https://i.pinimg.com/originals/36/b3/5f/36b35f6b3a6ee8b154040504bed01a39.gif" />
 
-<p align="left">- 🔭 I’m currently working at: There is currently no demand<br>- 🌱 I’m currently learning: NestJS, NextJS<!---<img align="center" src="https://img.shields.io/badge/Express.js-404D59?style=plastic">, <img align="center" src="https://img.shields.io/badge/C%23-239120?style=plastic&logo=c-sharp&logoColor=white">, <img align="center" src="https://img.shields.io/badge/MongoDB-4EA94B?style=plastic&logo=mongodb&logoColor=white">---><br>- 👯 I’m looking to collaborate on: There is currently no demand<br>- 🤔 I’m looking for help with: There is currently no demand<br>- 💬 Contact me about My Project, Copyright, or Job at <a href="https://hienminh-portfolio.vercel.app/"><img align="center" height="22" src="https://img.shields.io/badge/Contact-me-1abc9c.svg"></a><br>- 📫 How to reach me: Gmail, Discord, Facebook (I will respond within 24 hours, sorry if it bothers you to wait.)<br>- ⚡ Favorite quote: I close my eyes, then I drift away, into the magic night I softly say. A silent prayer, like dreamers do, then I fall asleep to dream my dreams of you. - Roy Orbison</p>
+<p align="left">- 🔭 I’m currently working at: There is currently no demand<br>- 🌱 I’m currently learning: <a href="https://rust-lang.org/">Rust</a><!---<img align="center" src="https://img.shields.io/badge/Express.js-404D59?style=plastic">, <img align="center" src="https://img.shields.io/badge/C%23-239120?style=plastic&logo=c-sharp&logoColor=white">, <img align="center" src="https://img.shields.io/badge/MongoDB-4EA94B?style=plastic&logo=mongodb&logoColor=white">---><br>- 👯 I’m looking to collaborate on: Creating Discord's Bot<br>- 🤔 I’m looking for help with: There is currently no demand<br>- 💬 Contact me about My Project, Copyright, or Job at <a href="https://hienminh-portfolio.vercel.app/"><img align="center" height="22" src="https://img.shields.io/badge/Contact-me-1abc9c.svg"></a><br>- 📫 How to reach me: Gmail, Discord, Facebook (I will respond within 24 hours, sorry if it bothers you to wait.)<br>- ⚡ Favorite quote: I close my eyes, then I drift away, into the magic night I softly say. A silent prayer, like dreamers do, then I fall asleep to dream my dreams of you. - Roy Orbison</p>
 
 <h2 align="left"><img src="https://media1.giphy.com/media/chWLik9uddHFYRFEeu/giphy.gif?cid=6c09b952a4f1lh1b65y9pk2xrl9ksqgrty1nre3cf1vgwcng&ep=v1_internal_gif_by_id&rid=giphy.gif&ct=s" width="40px" height="35px"> Socials:</h2>
 
@@ -34,6 +34,7 @@
 ![Markdown](https://img.shields.io/badge/Markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-ba7327?style=for-the-badge&logo=rust&logoColor=white)
 
 - #### FrontEnd Frameworks & Template Engines:
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
@@ -78,10 +79,10 @@
    
 <h2 align="left"><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="40px" height="35px"> GitHub Stats:</h2>
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HienMinh56&hide_title=true&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=radical&locale=en&hide_border=false&order=1" height="195" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=HienMinh56&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=12&theme=radical&hide_border=false&order=2" height="195" alt="languages graph" />
-  <img src="https://streak-stats.demolab.com?user=HienMinh56&locale=en&mode=daily&theme=radical&hide_border=false&border_radius=5&order=3" height="190" alt="streak graph" />
-  <img src="https://github-trophies.vercel.app/?username=HienMinh56&theme=radical&column=6&row=2&margin-w=4&margin-h=8&no-bg=false&no-frame=false&order=4" height="200" alt="trophy graph" />
+  <img src="https://github-stats-extended.vercel.app/api?username=HienMinh56&show_icons=true&include_all_commits=true&theme=neon&hide_border=false&order=1" height="195" alt="stats graph"  />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=HienMinh56&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=12&theme=neon&hide_border=false&order=2" height="195" alt="languages graph" />
+  <img src="https://streak-stats.demolab.com?user=HienMinh56&locale=en&mode=daily&theme=neon&hide_border=false&border_radius=5&order=3" height="190" alt="streak graph" />
+  <img src="https://github-trophies.vercel.app/?username=HienMinh56&theme=neon&column=6&row=2&margin-w=4&margin-h=8&no-bg=false&no-frame=false&order=4" height="200" alt="trophy graph" />
 </div>
 
 <h2 align="left"><img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcTkxZXdnd21kc2ZzYXZqbmJwOGFnZ2FtcWdiYzNhZW9qNGMzZDJsYyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/NLu0gwvgUMdxPtAHqS/giphy.webp" width="40px" height="35px"> My Contributions:</h2>
