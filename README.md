@@ -80,7 +80,7 @@
 <h2 align="left"><img src="https://media.giphy.com/media/cj87CxfRtrUifF3Ryk/giphy.gif" width="40px" height="35px"> GitHub Stats:</h2>
 <div align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=HienMinh56&show_icons=true&include_all_commits=true&theme=neon&hide_border=false&order=1" height="195" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=HienMinh56&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=12&theme=neon&hide_border=false&order=2" height="195" alt="languages graph" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=HienMinh56&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=12&theme=neon&hide_border=false&order=2" height="195" alt="languages graph" />
   <img src="https://streak-stats.demolab.com?user=HienMinh56&locale=en&mode=daily&theme=neon&hide_border=false&border_radius=5&order=3" height="190" alt="streak graph" />
   <img src="https://github-trophies.vercel.app/?username=HienMinh56&theme=neon&column=6&row=2&margin-w=4&margin-h=8&no-bg=false&no-frame=false&order=4" height="200" alt="trophy graph" />
 </div>
@@ -106,4 +106,4 @@
   <img src="https://img.shields.io/badge/Made%20with-Markdown-1f425f.svg">
 </div>
 
-<div align="center"><h4>Copyright © 2026 HienMinh56(Fancy)</h4></div>
+<div align="center"><h4>Copyright © 2027 HienMinh56(Fancy)</h4></div>
